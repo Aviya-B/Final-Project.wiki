@@ -1,4 +1,19 @@
-This section is our personal diary. In this diary we will document our meetings(with Guy and without him), code improvements , etc.
+This section is our personal diary. In this diary we will document our meetings(with Guy and without him), summaries of activities, progress, etc.
+
 | Date | Description |
 | --- | --- |
-| `20/08/2018` | Selecting an academic advisor from the list appearing on the website, sending an email to Dr. Guy Leshem,  and we got a approval from him that he can to will guide us to a final project |
+| 20/08/2018 | Selecting an academic advisor from the list appearing on the website, sending an email to Dr. Guy Leshem,  and we got a approval from him that he can to will guide us to a final project |
+| 23/08/2018 | We sent an email to Dr. Guy Leshem, to decide day for an appointment in order to hear proposals and to select a topic for a final project |
+| 29/08/2018 | A phone call with Guy Leshem, in which proposals for a research project are heard. Dr. Guy Leshem sent us an email with the suggestions we could read and select a subject for the project |
+| 12/09/2018 | we sent an email to Dr. Assaf Shpanier with the name of the chosen advisor and the idea for a final project |
+| 15/09/2018 | We sent an e-mail to Dr. Assaf Shpanier with a description of the project and an explanation of why the project requires work in pairs, and receiving approval from him |
+| 21/10/2018 | We filled out התנעה form  |
+| 19/11/2018 | Meeting-We met with Dr. Guy Leshem to start filling in the first report we discussed in the requirements document and we began filling out the proposal form and we update the התנעה form |
+| 24/11/2018 | We opened a repository in Github to create our project management system |
+| 16/12/2018 | We met with Dr. Guy Leshem, progress in the first report and update of the proposal form and literature  review. We linked our Github project to the main projects list at -projects.jce.ac.il |
+| 18/12/2018 | We add and update the project log. Summaries of activities, progress, and meetings |
+| 19/12/2018 | Completion of the proposal form, sending the form to Dr. Guy Leshem for approval and signature |
+
+ 
+
+
