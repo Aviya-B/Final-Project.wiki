@@ -10,7 +10,7 @@ This section is our personal diary. In this diary we will document our meetings(
 | 21/10/2018 | We filled out התנעה form  |
 | 19/11/2018 | **Meeting**-We met with Dr. Guy Leshem to start filling in the first report we discussed in the requirements document and we began filling out the proposal form and we update the התנעה form |
 | 24/11/2018 | We opened a repository in Github to create our project management system |
-| 16/12/2018 | **Meeting**-We met with Dr. Guy Leshem, progress in the first report and update of the proposal form and literature  review. We linked our Github project to the main projects list at -[projects.jce.ac.il](https://www.google.com) |
+| 16/12/2018 | **Meeting**-We met with Dr. Guy Leshem, progress in the first report and update of the proposal form and literature  review. We linked our Github project to the main projects list at -[projects.jce.ac.il](https://projects.jce.ac.il//) |
 | 18/12/2018 | We add and update the project log. Summaries of activities, progress, and meetings |
 | 19/12/2018 | Completion of the proposal form, sending the form to Dr. Guy Leshem for approval and signature |
 
