@@ -17,5 +17,6 @@ This model shows the effects of adjacent and co-channel interference on a PSK
 modulated signal.
 ![](https://github.com/Aviya-B/Final-Project/blob/master/adjacent.png)
 The spectra of the original and interfering signals and the noisy transmitted signal
-https://github.com/Aviya-B/Final-Project/blob/master/noisy%20transmitted.png
+![](https://github.com/Aviya-B/Final-Project/blob/master/noisy%20transmitted.png)
+
 
