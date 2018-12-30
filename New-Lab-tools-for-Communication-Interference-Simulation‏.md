@@ -10,4 +10,5 @@ using a portable laptop with the lid closed and connected to an external monitor
 correct this try changing your access point to use a lower 2.4 channel or else a 5
 GHz bandwidth. Certain inside elements such as GPS, nonlinearity of the wave
 can hinder the performance of a wireless network as well.
+![](https://github.com/Aviya-B/Final-Project/blob/master/barrier.png)
 
