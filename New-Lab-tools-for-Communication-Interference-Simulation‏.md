@@ -13,4 +13,7 @@ can hinder the performance of a wireless network as well.
 ![](https://github.com/Aviya-B/Final-Project/blob/master/barrier2.png)
 This model shows the effects of adjacent and co-channel interference on a PSK
 modulated signal.
+![](https://github.com/Aviya-B/Final-Project/blob/master/adjacent.png)
+The spectra of the original and interfering signals and the noisy transmitted signal
+
 
