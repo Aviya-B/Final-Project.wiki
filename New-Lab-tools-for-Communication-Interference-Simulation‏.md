@@ -11,4 +11,6 @@ correct this try changing your access point to use a lower 2.4 channel or else a
 GHz bandwidth. Certain inside elements such as GPS, nonlinearity of the wave
 can hinder the performance of a wireless network as well.
 ![](https://github.com/Aviya-B/Final-Project/blob/master/barrier2.png)
+This model shows the effects of adjacent and co-channel interference on a PSK
+modulated signal.
 
