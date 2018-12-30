@@ -12,11 +12,18 @@ GHz bandwidth. Certain inside elements such as GPS, nonlinearity of the wave
 can hinder the performance of a wireless network as well.
 ![](https://github.com/Aviya-B/Final-Project/blob/master/barrier2.png)
 
+Thus, in this project we will work on new simulation model for communication interference caused by different sources. 
+In addition we will consider the effect of construction materials on the multipath and interference environment..
 
-This model shows the effects of adjacent and co-channel interference on a PSK
-modulated signal.
+An example to model that implies communication interference is: “Adjacent and co-channel interference” model in MATLAB that shows the effects of adjacent and co-channel interference on a PSK modulated signal.
+
 ![](https://github.com/Aviya-B/Final-Project/blob/master/adjacent.png)
-The spectra of the original and interfering signals and the noisy transmitted signal
-![](https://github.com/Aviya-B/Final-Project/blob/master/noisy%20transmitted.png)
 
+•	The spectra of the original and interfering signals and the noisy transmitted signal
+
+![](https://github.com/Aviya-B/Final-Project/blob/master/noisy%20transmitted.png)
+•	The spectrum of the received signal:
+
+
+•	A scatter plot of the received signal constellation:
 ![](https://github.com/Aviya-B/Final-Project/blob/master/noisy%20transmitted%20signal.png)
