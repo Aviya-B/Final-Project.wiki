@@ -1,1 +1,13 @@
-Welcome to the Final-Project wiki!
+The goal of this project is new tools that simulate communication interference. In
+both the home and the office, the type of materials used in the construction can
+have a positive or negative effect on the wireless network for that building. The
+following list contains common building materials and their known effect of the
+signal of a wireless network. Additionally, there are several sources of interference
+that also may be appears in the home or office. These include certain types of
+LCD monitors, which emit harmonic interference at the 2.4 GHz bandwidth, which
+runs between channels 11 and 14. Interference like this will be at its worst while
+using a portable laptop with the lid closed and connected to an external monitor, to
+correct this try changing your access point to use a lower 2.4 channel or else a 5
+GHz bandwidth. Certain inside elements such as GPS, nonlinearity of the wave
+can hinder the performance of a wireless network as well.
+
