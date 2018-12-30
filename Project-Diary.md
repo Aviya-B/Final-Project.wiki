@@ -13,7 +13,9 @@ This section is our personal diary. In this diary we will document our meetings(
 | 16/12/2018 | **Meeting**-We met with Dr. Guy Leshem, progress in the first report and update of the proposal form and literature  review. We linked our Github project to the main projects list at -[projects.jce.ac.il](https://projects.jce.ac.il//) |
 | 18/12/2018 | We add and update the project log. Summaries of activities, progress, and meetings |
 | 19/12/2018 | Completion of the proposal form, sending the form to Dr. Guy Leshem for approval and signature |
-
+| 26/12/2018 |  A phone call with Guy Leshem, He explained to us the documents we had to write(SDS,SRS,ZFR), what they should contain and how to build them.
+We also talked about the continuation of the process and how we are progressing in the project |
+| 27/12/2018 | **Meeting**- We met at the college to begin writing the requirements documents |
  
 
 
