@@ -23,7 +23,7 @@ An example to model that implies communication interference is: “Adjacent and 
 
 ![](https://github.com/Aviya-B/Final-Project/blob/master/noisy%20transmitted.png)
 •	The spectrum of the received signal:
-
+![](https://github.com/Aviya-B/Final-Project/blob/master/received%20signal.png)
 
 •	A scatter plot of the received signal constellation:
 ![](https://github.com/Aviya-B/Final-Project/blob/master/noisy%20transmitted%20signal.png)
