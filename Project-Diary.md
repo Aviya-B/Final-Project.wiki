@@ -17,4 +17,4 @@ This section is our personal diary. In this diary we will document our meetings(
 | 27/12/2018 | **Meeting**- We met at the college to begin writing the requirements documents |
 |13/01/2019 | **Meeting**- We met with Dr. Guy Leshem, he explained to us about the SRS and the Alpha report. He explained to us what the report should contain and what we should submit  |
 |20/01/2019 | **Meeting**-We met at the college to work on the Alpha report   |
-
+|10/02/2019 | **Meeting**-We met  Dr. Guy Leshem  at the college in order to find a solution to our research problem and to continue working on the Alpha report   |
