@@ -18,3 +18,5 @@ This section is our personal diary. In this diary we will document our meetings(
 |13/01/2019 | **Meeting**- We met with Dr. Guy Leshem, he explained to us about the SRS and the Alpha report. He explained to us what the report should contain and what we should submit  |
 |20/01/2019 | **Meeting**-We met at the college to work on the Alpha report   |
 |10/02/2019 | **Meeting**-We met  Dr. Guy Leshem  at the college in order to find a solution to our research problem and to continue working on the Alpha report   |
+|11/03/2019 |   A phone call with Guy Leshem, We talked about how to progress in the project, we continued where we last stopped and sent him the code of OFDM in MATLAB  |
+|13/03/2019 | Video call. We talked and tried to integrate the OFDM in our system, we tried different ways - to insert the component itself into the system or insert the component code into the system, Guy updated.   |
