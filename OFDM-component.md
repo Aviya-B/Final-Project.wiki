@@ -10,4 +10,6 @@ where {Xk} are data symbols, N is the number of subcarriers, and T is the OFDM s
 The data symbols, Xk, are usually complex and can be from any modulation alphabet, e.g., QPSK, 16-QAM, or 64-QAM.
 
 The figure shows an OFDM modulator. It consists of a bank of N complex modulators, where each corresponds to one OFDM subcarrier.
+
+
 ![](https://github.com/Aviya-B/Final-Project/blob/master/pic/3.png)
