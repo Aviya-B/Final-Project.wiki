@@ -1,0 +1,9 @@
+Since there are different types of wireless networks operating in the same unlicensed frequency band, it is possible for two different networks to interfere with each other. This interference can cause transmission failures in both the networks. There are no standard methods to achieve coexistence of two different wireless networks. The IEEE 802.15.2 standard  specifies recommended practices to achieve the coexistence of Wireless Personal Area Networks (WPAN) with other wireless devices operating in unlicensed frequency bands. WLAN communication requires a minimum of 20 MHz bandwidth, while Bluetooth Low Energy devices require only 2 MHz bandwidth. WLAN uses a channel access mechanism called Carrier-Sense Multiple Access with Collision Avoidance (CSMA/CA), while BLE devices use frequency hopping. Interference occurs when the operating frequency of BLE and WLAN devices overlap. To minimize the interference, coexistence mechanisms can be used.
+
+Coexistence mechanisms are broadly classified into the following two categories :
+
+Collaborative: This mechanism requires a communication link between the BLE and WLAN networks. Since these two networks can communicate with each other, one of these networks will pause its transmission while the other is using the channel. This mechanism is used when the WLAN and BLE devices are embedded into the same physical device.
+
+Non-Collaborative: This mechanism does not require any communication link between the BLE and WLAN networks. Since these two networks cannot communicate with each other, the networks will use their own methods to detect the interference of the other network. This mechanism is used when the WLAN and BLE devices are not embedded into same physical device.
+
+This example illustrates a non-collaborative coexistence mechanism for BLE devices with WLAN.
