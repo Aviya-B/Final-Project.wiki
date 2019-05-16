@@ -5,5 +5,3 @@ Coexistence mechanisms are broadly classified into the following two categories 
 Collaborative: This mechanism requires a communication link between the BLE and WLAN networks. Since these two networks can communicate with each other, one of these networks will pause its transmission while the other is using the channel. This mechanism is used when the WLAN and BLE devices are embedded into the same physical device.
 
 Non-Collaborative: This mechanism does not require any communication link between the BLE and WLAN networks. Since these two networks cannot communicate with each other, the networks will use their own methods to detect the interference of the other network. This mechanism is used when the WLAN and BLE devices are not embedded into same physical device.
-
-This example illustrates a non-collaborative coexistence mechanism for BLE devices with WLAN.
