@@ -1,6 +1,8 @@
 # Software Requirements Specification.
 <div dir="rtl">
+
 ### הקדמה
+
 #### מטרה
 
 מטרת הפרויקט היא לפתח כלים חדשים המדמים הפרעות בתקשורת, כאשר קיים מגוון של גורמים להפרעות תקשורת: 
@@ -22,5 +24,7 @@
 בהמשך המסמך נתאר תרחישים שונים היכולים להתרחש במערכת, נתאר את בעלי העניין במערכת ומה מטרותיהם. נציג את דרישות המערכת ומה התוכנה תכלול בתוכה.
 ### תרחישי שימוש – Use Cases
 #### טבלת שחקנים ובעלי עניין ומטרותיהם
-
+| ***שם שחקן*** | ***מטרות*** |
+| --- | --- |
+| 20/08/2018 | Selecting an academic advisor from the list appearing on the website, sending an email to Dr. Guy Leshem,  and we got a approval from him that he can to will guide us to a final project |
 </div>
