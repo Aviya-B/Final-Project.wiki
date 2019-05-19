@@ -26,5 +26,5 @@
 #### טבלת שחקנים ובעלי עניין ומטרותיהם
 | ***שם שחקן*** | ***מטרות*** |
 | --- | --- |
-| 20/08/2018 | Selecting an academic advisor from the list appearing on the website, sending an email to Dr. Guy Leshem,  and we got a approval from him that he can to will guide us to a final project |
+| .מפתח | לדמות הפרעות בתקשורת הנגרמות ממתכת על מנת ללמוד כיצד ניתן להתגבר על הפרעות אלה |
 </div>
