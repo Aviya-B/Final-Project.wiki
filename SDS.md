@@ -1,8 +1,11 @@
 <div dir="rtl">
+
 ### מהי המערכת
 
 תרשים ה Use Case הבא מתאר את ארכיטקטורת המערכת ממבט כללי, מהם הפעולות שהמערכת תבצע ומיהם שחקני המערכת.
+
 ![](https://github.com/Aviya-B/Final-Project/blob/master/pic/uml.png)
+
 
 
 ### תהליכים ונתוני המערכת
@@ -20,9 +23,18 @@
 למקלטים ולמשדרים נוסיף רכיבים שישפרו ביצועים או שיגרמו למערכת להתנהג אחרת וכך נחקור את השפעת ההפרעה על המערכת.
 נשתמש ברכיבים שונים ביניהם נתבים שנוסיף למערכת על מנת לסמלץ מערכות שונות עם הפרעות שונות בתקשורת נתונים, בין היתר ב נשתמש ב OFDM. 
 ### תרשימים
+
 ![](https://github.com/Aviya-B/Final-Project/blob/master/pic/alg.jpg)
 
+
+
 #### תרשים רצף התנהגותי – Sequence Diagrams
+
+
 ![](https://github.com/Aviya-B/Final-Project/blob/master/pic/seq.jpg)
+
+
+
+[תכנית בדיקות](https://github.com/Aviya-B/Final-Project/wiki/Tests)
 
 </div>
