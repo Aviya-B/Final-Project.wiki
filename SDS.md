@@ -28,13 +28,15 @@
 
 
 
-#### תרשים רצף התנהגותי – Sequence Diagrams
+### תרשים רצף התנהגותי – Sequence Diagrams
+
 
 
 ![](https://github.com/Aviya-B/Final-Project/blob/master/pic/seq.jpg)
 
 
 
-[תכנית בדיקות](https://github.com/Aviya-B/Final-Project/wiki/Tests)
+
+##  [תכנית בדיקות](https://github.com/Aviya-B/Final-Project/wiki/Tests)
 
 </div>
