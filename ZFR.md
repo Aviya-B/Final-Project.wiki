@@ -40,4 +40,13 @@
 ![](https://github.com/Aviya-B/Final-Project/blob/master/pic/scram.png)
 
 
+
+### אבני דרך עיקריות:
+##### - שלב ההכנה:
+* התקנת Matlab
+* לימוד סימולציות ב- Matlab
+* הפרעות למידה במכשירים חשמליים (כגון Bluetooth, Wi-Fi)
+##### - שלב הפיתוח
+סימולציה של הפרעות Wi-Fi על ידי מערכת סימולציה Matlab
+##### - שלב בדיקות
 </div>
