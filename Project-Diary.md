@@ -21,7 +21,6 @@ This section is our personal diary. In this diary we will document our meetings(
 |11/03/2019 |   A phone call with Guy Leshem, We talked about how to progress in the project, we continued where we last stopped and sent him the code of OFDM in MATLAB  |
 |13/03/2019 | Video call. We talked and tried to integrate the OFDM in our system, we tried different ways - to insert the component itself into the system or insert the component code into the system, Guy updated.   |
 |01/05/2019 | Video call. There is a model that we are supposed to build using the Matlab simulation system. We began to study the subject  |
-|01/05/2019 | After studying the subject, I began to build the model. Assembling blocks and connecting them using SIMULINK|
 |10/05/2019 | After studying the subject, I began to build the model. Assembling blocks and connecting them using SIMULINK|
 | 15/05/2019 |  A phone call with Guy Leshem, I updated him on the progress of the project and asked him for help with the problems I encountered during my work |
 |26/05/2019 |  A phone call with Guy Leshem, I sent him the system I built and tried to fix bugs that prevent the system from running properly. Still working on it. |
