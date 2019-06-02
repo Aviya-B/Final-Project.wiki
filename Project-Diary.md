@@ -24,5 +24,5 @@ This section is our personal diary. In this diary we will document our meetings(
 |10/05/2019 | After studying the subject, I began to build the model. Assembling blocks and connecting them using SIMULINK|
 | 15/05/2019 |  A phone call with Guy Leshem, I updated him on the progress of the project and asked him for help with the problems I encountered during my work |
 |26/05/2019 |  A phone call with Guy Leshem, I sent him the system I built and tried to fix bugs that prevent the system from running properly. Still working on it. |
-
+|30/05/2019 |Submission of a beta report |
 
