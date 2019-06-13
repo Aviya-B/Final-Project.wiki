@@ -26,4 +26,5 @@ This section is our personal diary. In this diary we will document our meetings(
 |26/05/2019 |  A phone call with Guy Leshem, I sent him the system I built and tried to fix bugs that prevent the system from running properly. Still working on it. |
 |30/05/2019 |Submission of a beta report |
 |04/06/2019 |We contacted Matlab's representative in Israel to help us solve the problem in our model. |
-|10/06/2019 |We were able to overcome 2 errors that appeared in running the model. We encountered a new problem with the ERROR RATE block. We again turned to the Metlab representative in Israel after I was unable to overcome the problem for several days. |
+|10/06/2019 |The Matlab representatives in Israel managed to find the mistakes in our model and helped us to solve them. |
+|13/06/2019 |We were able to overcome 2 errors that appeared in running the model. We encountered a new problem with the ERROR RATE block. We again turned to the Metlab representative in Israel after I was unable to overcome the problem for several days. |
