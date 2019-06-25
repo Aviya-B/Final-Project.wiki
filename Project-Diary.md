@@ -28,3 +28,5 @@ This section is our personal diary. In this diary we will document our meetings(
 |04/06/2019 |We contacted Matlab's representative in Israel to help us solve the problem in our model. |
 |10/06/2019 |The Matlab representatives in Israel managed to find the mistakes in our model and helped us to solve them. |
 |13/06/2019 |We were able to overcome 2 errors that appeared in running the model. We encountered a new problem with the ERROR RATE block. We again turned to the Metlab representative in Israel after I was unable to overcome the problem for several days. |
+|19/06/2019 |The model ran !! |
+|20/06/2019 |I began to channel interference into the system I had built |
