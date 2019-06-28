@@ -31,3 +31,5 @@ This section is our personal diary. In this diary we will document our meetings(
 |13/06/2019 |We were able to overcome 2 errors that appeared in running the model. We encountered a new problem with the ERROR RATE block. We again turned to the Metlab representative in Israel after I was unable to overcome the problem for several days. |
 |19/06/2019 |The model ran !! |
 |20/06/2019 |I began to channel interference into the system I had built |
+|28/06/2019 |The final report will be forwarded to Dr. Guy Leshem in order to approve the report |
+|30/06/2019 |Submission of a final report and a video |
